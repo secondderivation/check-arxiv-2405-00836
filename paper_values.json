@@ -1,0 +1,12 @@
+{
+ "_about": "arXiv:2405.00836v2 values transcribed by hand by Claude A on 2026-11-30 from sources/2405.00836/src-v2/Nothing_nuV2.tex (abstract, Secs. 1-2, Table 1).",
+ "sec21": {"c_nu_coef": 1.0e-2, "c_nu_mass_meV": 50, "z_nu": 100, "k_fs_coef_h_Mpc": 0.04, "k_fs_sum_meV": 58, "omega_nu_coef": 6e-4, "f_nu": 4e-3, "suppression_z1": 0.02, "lensing_three_percent": 0.03, "omega_m_reduction": 0.017, "omega_m_precision_2sigma": 0.008},
+ "table1": {
+  "phys":   {"omb": 0.02249, "omc": 0.11852, "omm": 0.14131, "H0": 68.33, "sigma8": 0.8175, "S8": [0.8212, 0.0096], "mnu_95": 0.0741},
+  "tpos":   {"omb": 0.02248, "omc": 0.11880, "omm": 0.14127, "H0": 68.43, "sigma8": 0.8246, "S8": [0.827, 0.010], "mnu_95": 0.0926},
+  "tfree":  {"omb": 0.02255, "omc": 0.11780, "omm": 0.14036, "H0": 68.87, "sigma8": 0.8123, "S8": [0.807, 0.013], "mnu": [-0.156, 0.093, 0.085]}},
+ "s8_text": {"shift_sigma": 1.5, "error_increase": 0.40},
+ "abstract": {"mnu_meV": -160, "err_meV": 90, "exclusion_confidence": 0.99},
+ "three_sigma_text": 3.0, "min_sum_eV": 0.058,
+ "tau": {"As_increase": 0.088, "two_dtau": 0.088, "tau_true": 0.098, "planck18": [0.054, 0.0073], "nsig_planck18": 6.0, "alt": [[0.051, 0.006, 7.8], [0.058, 0.006, 6.7]], "As_increase_0_to_58": 0.025, "tau_0_to_58": 0.066, "nsig_0_to_58": 1.7}
+}

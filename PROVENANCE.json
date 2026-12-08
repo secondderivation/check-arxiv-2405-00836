@@ -1,0 +1,55 @@
+{
+  "paper": "2405.00836v2",
+  "runs": [
+    {
+      "role": "A",
+      "stage": "V2",
+      "provider": "claude",
+      "model": null,
+      "reasoning_effort": null,
+      "client": null,
+      "tokens_input": null,
+      "tokens_cache_read": null,
+      "tokens_cache_write": null,
+      "tokens_output": null,
+      "tokens_reasoning": null,
+      "session_minutes": null,
+      "active_minutes": null,
+      "measured": null
+    },
+    {
+      "role": "B",
+      "stage": "V4",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "client": "Codex Desktop 0.171.0-alpha.13.2",
+      "tokens_input": 52614,
+      "tokens_cache_read": 1091584,
+      "tokens_cache_write": 0,
+      "tokens_output": 14080,
+      "tokens_reasoning": 1036,
+      "session_minutes": 8,
+      "active_minutes": 4,
+      "measured": "transcript"
+    },
+    {
+      "role": "C",
+      "stage": "V5",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "client": "Codex Desktop 0.171.0-alpha.13.2",
+      "tokens_input": 23957,
+      "tokens_cache_read": 438912,
+      "tokens_cache_write": 0,
+      "tokens_output": 2725,
+      "tokens_reasoning": 83,
+      "session_minutes": 3,
+      "active_minutes": 0,
+      "measured": "transcript"
+    }
+  ],
+  "coverage": "Per recorded run. A null value means unavailable. Model minutes and compute time are different measures. No total is inferred across overlapping sessions.",
+  "first_pass_bounded_elapsed_seconds": 1.2367515419973643
+}

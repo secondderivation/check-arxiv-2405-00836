@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2405.00836v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2405-00836
+references:
+  - type: article
+    title: "No νs is Good News"
+    authors:
+      - name: "N. Craig"
+      - name: "D. Green"
+      - name: "J. Meyers"
+      - name: "S. Rajendran"
+    url: https://arxiv.org/abs/2405.00836v2
